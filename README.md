@@ -1,6 +1,6 @@
 # 🔬 Analyse de lésions cutanées par vision par ordinateur (OpenCV)
 
-Pipeline de **vision par ordinateur classique** (sans Deep Learning) qui détecte, segmente et analyse une lésion de la peau sur une image dermoscopique, puis calcule un **score de risque inspiré de la règle ABCDE**.
+Pipeline de **vision par ordinateur classique** (sans Deep Learning) qui détecte, segmente et analyse une lésion de la peau sur une image dermoscopique (ISIC 2017). Il extrait des **caractéristiques morphologiques et de texture**, puis calcule un **score de risque basé sur la règle ABCDE**.
 
 📓 **Notebook :** [`skin_lesion_opencv.ipynb`](skin_lesion_opencv.ipynb)
 
@@ -12,52 +12,55 @@ Pipeline de **vision par ordinateur classique** (sans Deep Learning) qui détect
 Image dermoscopique (ISIC 2017)
    │
    ▼  Prétraitement      → redimensionnement 512×512, niveaux de gris, histogrammes
-   ▼  Filtres            → comparaison Gaussien / Médian / Bilatéral / CLAHE  (retenu : Bilatéral + CLAHE)
+   ▼  Filtres            → comparaison Gaussien / Médian / Bilatéral / CLAHE
    ▼  Segmentation       → comparaison Otsu / Adaptatif / Triangle / Watershed (retenu : Triangle)
    ▼  Morphologie        → fermeture (noyau elliptique), conservation et remplissage de la plus grande région
    ▼  Contours           → Canny, Sobel, Laplacien, plus grand contour (findContours)
-   ▼  Mesures            → aire, périmètre, circularité, irrégularité, diamètre
-   ▼  Texture            → coins de Harris, détection de blobs
-   ▼  Score de risque    → lésion « suspecte » ou « peu suspecte »
+   ▼  Morphologie        → aire, périmètre, circularité, irrégularité, diamètre
+   ▼  Texture            → GLCM (contraste, homogénéité, énergie, corrélation), entropie LBP, coins de Harris, blobs
+   ▼  Score ABCDE        → lésion « suspecte » ou « peu suspecte »
 ```
 
-## 📏 Score de risque
+## 📏 Score de risque basé sur la règle ABCDE
 
-| Critère ABCDE | Mesure | Seuil |
+| Critère | Mesure | Suspect si |
 |---|---|---|
-| **B** – Bords | Circularité $4\pi A / P^2$ | < 0,5 |
-| **B** – Bords | Irrégularité $P / \sqrt{A}$ | > 20 |
+| **A** – Asymétrie | Non-recouvrement du masque avec son reflet selon ses 2 axes principaux | > 0,20 |
+| **B** – Bords | Circularité $4\pi A / P^2$ ou irrégularité $P / \sqrt{A}$ | < 0,5 ou > 20 |
+| **C** – Couleurs | Nombre de couleurs dermoscopiques (blanc, rouge, brun clair, brun foncé, bleu-gris, noir) | ≥ 3 |
 | **D** – Diamètre | Plus grand côté du rectangle englobant | > 200 px |
-| Texture | Nombre de coins de Harris | > 800 |
-| Texture | Nombre de blobs | > 5 |
+| **E** – Évolution | Nécessite un suivi dans le temps | non mesurable sur une image |
 
-Score sur 5 : une lésion est jugée **suspecte à partir de 3 points**.
+Score ABCD sur 4 : lésion **suspecte à partir de 2 critères**.
 
-**Exemples :**
-- `ISIC_0000009` : circularité 0,45, diamètre 317 px → ⚠️ **suspecte**
-- `ISIC_0014821` : circularité 0,71, diamètre 298 px → ✅ **peu suspecte** (score 1/5)
+## 📊 Résultats (12 images ISIC 2017)
+
+- **5 lésions jugées suspectes**, 7 peu suspectes.
+- Exemple `ISIC_0000009` : 3 couleurs (brun clair, brun foncé, bleu-gris) et diamètre de 313 px → **score 2/4, suspecte**.
+- Exemple `ISIC_0014821` : 2 couleurs et circularité de 0,71 → **score 1/4, peu suspecte**.
 
 ---
 
 ## ⚠️ Limites et pistes d'amélioration
 
-- Seuls les critères **B** et **D** de la règle ABCDE sont implémentés : l'**asymétrie** (A) et la **couleur** (C) restent à ajouter.
+- Sur ces images, **A** ne se déclenche jamais et **D** presque toujours : les seuils, fixés à la main, doivent être **calibrés** sur des images annotées.
 - Le diamètre est mesuré en **pixels**, sans échelle physique (la règle clinique utilise 6 mm).
-- Les seuils sont **fixés à la main** et la segmentation n'est **pas encore évaluée** sur les masques de référence ISIC (Dice, IoU).
-- Piste : comparer avec une segmentation par Deep Learning (U-Net).
+- **E (Évolution)** n'est pas mesurable sur une seule image.
+- La segmentation n'est pas encore évaluée sur les masques de référence ISIC (Dice, IoU), ni le score sur les diagnostics réels.
+- Pistes : apprendre les seuils à partir des caractéristiques ABCD et de texture, puis comparer avec un U-Net.
 - Projet d'apprentissage : il **ne remplace pas un diagnostic médical**.
 
 ---
 
 ## 🛠️ Technologies
 
-Python · OpenCV · NumPy · Matplotlib — exécuté sur **Google Colab**.
+Python · OpenCV · scikit-image (GLCM, LBP) · NumPy · pandas · Matplotlib
 
 ## ▶️ Reproduire
 
-1. Télécharger les images du jeu de données [ISIC 2017](https://challenge.isic-archive.com/data/#2017).
+1. Télécharger les images du jeu de données [ISIC 2017](https://challenge.isic-archive.com/data/#2017) et les placer dans `data/ISIC-2017_Training_Data/` (et `ISIC_0014821.jpg` dans `data/`).
 2. `pip install -r requirements.txt`
-3. Ouvrir le notebook et adapter la variable `path` vers vos images.
+3. Exécuter le notebook.
 
 ---
 
