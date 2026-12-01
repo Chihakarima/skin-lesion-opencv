@@ -29,9 +29,9 @@ Image dermoscopique (ISIC 2017)
 | **B** – Bords | Circularité $4\pi A / P^2$ ou irrégularité $P / \sqrt{A}$ | < 0,5 ou > 20 |
 | **C** – Couleurs | Nombre de couleurs dermoscopiques (blanc, rouge, brun clair, brun foncé, bleu-gris, noir) | ≥ 3 |
 | **D** – Diamètre | Plus grand côté du rectangle englobant | > 200 px |
-| **E** – Évolution | Nécessite un suivi dans le temps | non mesurable sur une image |
+| **E** – Évolution | Comparaison de 2 examens de la même lésion (après normalisation de l'éclairage) | aire ou diamètre +20 %, nouvelle couleur, asymétrie +0,05 |
 
-Score ABCD sur 4 : lésion **suspecte à partir de 2 critères**.
+Score ABCD sur 4 pour une image seule, **ABCDE sur 5** avec deux examens : lésion **suspecte à partir de 2 critères**.
 
 ## 📊 Résultats (12 images ISIC 2017)
 
@@ -39,13 +39,22 @@ Score ABCD sur 4 : lésion **suspecte à partir de 2 critères**.
 - Exemple `ISIC_0000009` : 3 couleurs (brun clair, brun foncé, bleu-gris) et diamètre de 313 px → **score 2/4, suspecte**.
 - Exemple `ISIC_0014821` : 2 couleurs et circularité de 0,71 → **score 1/4, peu suspecte**.
 
+**Critère E, testé sur un suivi simulé** à partir de `ISIC_0000012` (ISIC 2017 ne contient pas de suivi réel) :
+
+| Second examen | Changements détectés | E | Score ABCDE |
+|---|---|---|---|
+| Lésion qui grossit et fonce | aire +70 %, diamètre +29 %, nouvelle couleur (noir) | 1 | **3/5, suspecte** |
+| Lésion stable (lumière +5 %, rotation 5°) | aucun | 0 | **0/5, peu suspecte** |
+
+Le cas stable a révélé que la détection des couleurs était sensible à l'éclairage : une **normalisation sur la peau saine** a été ajoutée pour éviter cette fausse alerte.
+
 ---
 
 ## ⚠️ Limites et pistes d'amélioration
 
 - Sur ces images, **A** ne se déclenche jamais et **D** presque toujours : les seuils, fixés à la main, doivent être **calibrés** sur des images annotées.
 - Le diamètre est mesuré en **pixels**, sans échelle physique (la règle clinique utilise 6 mm).
-- **E (Évolution)** n'est pas mesurable sur une seule image.
+- **E (Évolution)** n'est validé que sur un suivi **simulé** : il faudrait de vraies photos d'un même patient à plusieurs dates.
 - La segmentation n'est pas encore évaluée sur les masques de référence ISIC (Dice, IoU), ni le score sur les diagnostics réels.
 - Pistes : apprendre les seuils à partir des caractéristiques ABCD et de texture, puis comparer avec un U-Net.
 - Projet d'apprentissage : il **ne remplace pas un diagnostic médical**.
