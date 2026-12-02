@@ -1,4 +1,9 @@
 .ipynb_checkpoints/
-data/
 *.jpg
 *.png
+
+# Images non versionnées (licences ISIC) ; on garde seulement la liste des suivis
+data/*
+!data/sequential/
+data/sequential/*
+!data/sequential/suivis.json

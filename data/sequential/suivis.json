@@ -1,0 +1,1902 @@
+[
+ {
+  "lesion_id": "IL_5795371",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_6115319",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_6115319.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_7353870",
+   "day": 300,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_7353870.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 299
+ },
+ {
+  "lesion_id": "IL_3146033",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_0500874",
+   "day": 64,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0500874.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_8839128",
+   "day": 209,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_8839128.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 145
+ },
+ {
+  "lesion_id": "IL_4750046",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_0119548",
+   "day": 297,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0119548.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_8281208",
+   "day": 415,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_8281208.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 118
+ },
+ {
+  "lesion_id": "IL_1738900",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_9491036",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_9491036.jpg",
+   "license": "CC-BY-NC",
+   "attribution": "ViDIR Group, Department of Dermatology, Medical University of Vienna"
+  },
+  "t1": {
+   "isic_id": "ISIC_6125652",
+   "day": 183,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_6125652.jpg",
+   "license": "CC-BY-NC",
+   "attribution": "ViDIR Group, Department of Dermatology, Medical University of Vienna"
+  },
+  "jours": 182
+ },
+ {
+  "lesion_id": "IL_1459933",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_9948196",
+   "day": 4319,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_9948196.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_7636412",
+   "day": 4832,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_7636412.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 513
+ },
+ {
+  "lesion_id": "IL_7873354",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_7938795",
+   "day": 204,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_7938795.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_5797062",
+   "day": 442,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_5797062.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 238
+ },
+ {
+  "lesion_id": "IL_9454559",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_2276453",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_2276453.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_1564663",
+   "day": 183,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_1564663.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 182
+ },
+ {
+  "lesion_id": "IL_8061364",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_1428834",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_1428834.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_7573463",
+   "day": 490,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_7573463.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 489
+ },
+ {
+  "lesion_id": "IL_5692948",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_3599991",
+   "day": 209,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_3599991.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_4282399",
+   "day": 741,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_4282399.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 532
+ },
+ {
+  "lesion_id": "IL_4995235",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_6410525",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_6410525.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_2002073",
+   "day": 127,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_2002073.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 126
+ },
+ {
+  "lesion_id": "IL_3092764",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_4490292",
+   "day": 232,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_4490292.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_3733653",
+   "day": 841,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_3733653.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 609
+ },
+ {
+  "lesion_id": "IL_8631870",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_4732077",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_4732077.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_2341309",
+   "day": 113,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_2341309.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 112
+ },
+ {
+  "lesion_id": "IL_7081633",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_5990350",
+   "day": 1498,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_5990350.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_1948545",
+   "day": 1784,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_1948545.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 286
+ },
+ {
+  "lesion_id": "IL_4526909",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_3164088",
+   "day": 91,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_3164088.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_8985109",
+   "day": 385,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_8985109.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 294
+ },
+ {
+  "lesion_id": "IL_6812431",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_6354515",
+   "day": 898,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_6354515.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_8509577",
+   "day": 1428,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_8509577.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 530
+ },
+ {
+  "lesion_id": "IL_4228654",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_6197071",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_6197071.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_2787702",
+   "day": 178,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_2787702.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 177
+ },
+ {
+  "lesion_id": "IL_6356615",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_0560658",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0560658.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_2797353",
+   "day": 364,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_2797353.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 363
+ },
+ {
+  "lesion_id": "IL_6401296",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_9400536",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_9400536.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_7503950",
+   "day": 105,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_7503950.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 104
+ },
+ {
+  "lesion_id": "IL_8483170",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_2450714",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_2450714.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_3207651",
+   "day": 870,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_3207651.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 869
+ },
+ {
+  "lesion_id": "IL_3206110",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_8168471",
+   "day": 729,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_8168471.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_0247330",
+   "day": 918,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0247330.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 189
+ },
+ {
+  "lesion_id": "IL_3206915",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_5037614",
+   "day": 191,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_5037614.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_3023646",
+   "day": 304,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_3023646.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 113
+ },
+ {
+  "lesion_id": "IL_5057707",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_9252153",
+   "day": 702,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_9252153.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_5605645",
+   "day": 792,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_5605645.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 90
+ },
+ {
+  "lesion_id": "IL_6397990",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_2804881",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_2804881.jpg",
+   "license": "CC-BY-NC",
+   "attribution": "ViDIR Group, Department of Dermatology, Medical University of Vienna"
+  },
+  "t1": {
+   "isic_id": "ISIC_0273046",
+   "day": 487,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0273046.jpg",
+   "license": "CC-BY-NC",
+   "attribution": "ViDIR Group, Department of Dermatology, Medical University of Vienna"
+  },
+  "jours": 486
+ },
+ {
+  "lesion_id": "IL_0635397",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_6864827",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_6864827.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_2561898",
+   "day": 231,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_2561898.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 230
+ },
+ {
+  "lesion_id": "IL_7074124",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_9304528",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_9304528.jpg",
+   "license": "CC-BY-NC",
+   "attribution": "ViDIR Group, Department of Dermatology, Medical University of Vienna"
+  },
+  "t1": {
+   "isic_id": "ISIC_7070020",
+   "day": 366,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_7070020.jpg",
+   "license": "CC-BY-NC",
+   "attribution": "ViDIR Group, Department of Dermatology, Medical University of Vienna"
+  },
+  "jours": 365
+ },
+ {
+  "lesion_id": "IL_8589014",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_8347773",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_8347773.jpg",
+   "license": "CC-BY-NC",
+   "attribution": "ViDIR Group, Department of Dermatology, Medical University of Vienna"
+  },
+  "t1": {
+   "isic_id": "ISIC_8283552",
+   "day": 183,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_8283552.jpg",
+   "license": "CC-BY-NC",
+   "attribution": "ViDIR Group, Department of Dermatology, Medical University of Vienna"
+  },
+  "jours": 182
+ },
+ {
+  "lesion_id": "IL_8664460",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_8547558",
+   "day": 56,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_8547558.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_7084553",
+   "day": 147,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_7084553.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 91
+ },
+ {
+  "lesion_id": "IL_6373861",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_7170854",
+   "day": 561,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_7170854.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_6248008",
+   "day": 1654,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_6248008.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 1093
+ },
+ {
+  "lesion_id": "IL_3565152",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_6233212",
+   "day": 127,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_6233212.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_5495413",
+   "day": 429,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_5495413.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 302
+ },
+ {
+  "lesion_id": "IL_7802385",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_2012959",
+   "day": 1156,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_2012959.jpg",
+   "license": "CC-BY-NC",
+   "attribution": "ViDIR Group, Department of Dermatology, Medical University of Vienna"
+  },
+  "t1": {
+   "isic_id": "ISIC_2720971",
+   "day": 1521,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_2720971.jpg",
+   "license": "CC-BY-NC",
+   "attribution": "ViDIR Group, Department of Dermatology, Medical University of Vienna"
+  },
+  "jours": 365
+ },
+ {
+  "lesion_id": "IL_3621426",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_3467563",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_3467563.jpg",
+   "license": "CC-BY-NC",
+   "attribution": "ViDIR Group, Department of Dermatology, Medical University of Vienna"
+  },
+  "t1": {
+   "isic_id": "ISIC_2481044",
+   "day": 366,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_2481044.jpg",
+   "license": "CC-BY-NC",
+   "attribution": "ViDIR Group, Department of Dermatology, Medical University of Vienna"
+  },
+  "jours": 365
+ },
+ {
+  "lesion_id": "IL_3114210",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_2137416",
+   "day": 4279,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_2137416.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_4975524",
+   "day": 5194,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_4975524.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 915
+ },
+ {
+  "lesion_id": "IL_4631497",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_8599653",
+   "day": 2951,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_8599653.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_4009870",
+   "day": 3119,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_4009870.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 168
+ },
+ {
+  "lesion_id": "IL_3361621",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_7508811",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_7508811.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_7181296",
+   "day": 911,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_7181296.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 910
+ },
+ {
+  "lesion_id": "IL_6196367",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_7623203",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_7623203.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_7410175",
+   "day": 372,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_7410175.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 371
+ },
+ {
+  "lesion_id": "IL_3592455",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_4213535",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_4213535.jpg",
+   "license": "CC-BY-NC",
+   "attribution": "ViDIR Group, Department of Dermatology, Medical University of Vienna"
+  },
+  "t1": {
+   "isic_id": "ISIC_0274382",
+   "day": 366,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0274382.jpg",
+   "license": "CC-BY-NC",
+   "attribution": "ViDIR Group, Department of Dermatology, Medical University of Vienna"
+  },
+  "jours": 365
+ },
+ {
+  "lesion_id": "IL_1236424",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_9908881",
+   "day": 1499,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_9908881.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_5388184",
+   "day": 1820,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_5388184.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 321
+ },
+ {
+  "lesion_id": "IL_1434448",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_5737338",
+   "day": 190,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_5737338.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_9900191",
+   "day": 356,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_9900191.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 166
+ },
+ {
+  "lesion_id": "IL_5585541",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_7623316",
+   "day": 268,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_7623316.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_7949783",
+   "day": 638,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_7949783.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 370
+ },
+ {
+  "lesion_id": "IL_8320296",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_9488934",
+   "day": 120,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_9488934.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_0703440",
+   "day": 370,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0703440.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 250
+ },
+ {
+  "lesion_id": "IL_1769376",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_5923152",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_5923152.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_6767569",
+   "day": 377,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_6767569.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 376
+ },
+ {
+  "lesion_id": "IL_5873521",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_7072127",
+   "day": 64,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_7072127.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_3510420",
+   "day": 954,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_3510420.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 890
+ },
+ {
+  "lesion_id": "IL_3258388",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_6088305",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_6088305.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_5272223",
+   "day": 657,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_5272223.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 656
+ },
+ {
+  "lesion_id": "IL_3872027",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_1074654",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_1074654.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_3803651",
+   "day": 113,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_3803651.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 112
+ },
+ {
+  "lesion_id": "IL_6595944",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_0177150",
+   "day": 61,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0177150.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_6736963",
+   "day": 702,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_6736963.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 641
+ },
+ {
+  "lesion_id": "IL_1943618",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_4630423",
+   "day": 1309,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_4630423.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_1703885",
+   "day": 1610,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_1703885.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 301
+ },
+ {
+  "lesion_id": "IL_0116707",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_9025385",
+   "day": 108,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_9025385.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_8002875",
+   "day": 542,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_8002875.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 434
+ },
+ {
+  "lesion_id": "IL_9016565",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_4934950",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_4934950.jpg",
+   "license": "CC-BY-NC",
+   "attribution": "ViDIR Group, Department of Dermatology, Medical University of Vienna"
+  },
+  "t1": {
+   "isic_id": "ISIC_5505677",
+   "day": 213,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_5505677.jpg",
+   "license": "CC-BY-NC",
+   "attribution": "ViDIR Group, Department of Dermatology, Medical University of Vienna"
+  },
+  "jours": 212
+ },
+ {
+  "lesion_id": "IL_4868765",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_8029998",
+   "day": 636,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_8029998.jpg",
+   "license": "CC-0",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "t1": {
+   "isic_id": "ISIC_4359352",
+   "day": 741,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_4359352.jpg",
+   "license": "CC-BY",
+   "attribution": "Memorial Sloan Kettering Cancer Center"
+  },
+  "jours": 105
+ },
+ {
+  "lesion_id": "IL_9058479",
+  "label": "melanome",
+  "t0": {
+   "isic_id": "ISIC_2333303",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_2333303.jpg",
+   "license": "CC-BY-NC",
+   "attribution": "ViDIR Group, Department of Dermatology, Medical University of Vienna"
+  },
+  "t1": {
+   "isic_id": "ISIC_2779036",
+   "day": 366,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_2779036.jpg",
+   "license": "CC-BY-NC",
+   "attribution": "ViDIR Group, Department of Dermatology, Medical University of Vienna"
+  },
+  "jours": 365
+ },
+ {
+  "lesion_id": "IL_3868071",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_5173562",
+   "day": 555,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_5173562.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_4039290",
+   "day": 599,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_4039290.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 44
+ },
+ {
+  "lesion_id": "IL_1024513",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_5541444",
+   "day": 386,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_5541444.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_5330414",
+   "day": 542,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_5330414.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 156
+ },
+ {
+  "lesion_id": "IL_8750972",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_7702145",
+   "day": 386,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_7702145.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_8362909",
+   "day": 542,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_8362909.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 156
+ },
+ {
+  "lesion_id": "IL_2691697",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_2539171",
+   "day": 386,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_2539171.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_5156251",
+   "day": 542,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_5156251.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 156
+ },
+ {
+  "lesion_id": "IL_7333009",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_6829406",
+   "day": 386,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_6829406.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_8158357",
+   "day": 542,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_8158357.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 156
+ },
+ {
+  "lesion_id": "IL_1070299",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_6806897",
+   "day": 368,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_6806897.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_2092968",
+   "day": 526,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_2092968.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 158
+ },
+ {
+  "lesion_id": "IL_7449950",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_4739205",
+   "day": 377,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_4739205.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_2190816",
+   "day": 538,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_2190816.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 161
+ },
+ {
+  "lesion_id": "IL_9894698",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_5610497",
+   "day": 377,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_5610497.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_5119273",
+   "day": 538,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_5119273.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 161
+ },
+ {
+  "lesion_id": "IL_8170606",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_4108547",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_4108547.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_7016783",
+   "day": 162,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_7016783.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 161
+ },
+ {
+  "lesion_id": "IL_3756964",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_2722160",
+   "day": 201,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_2722160.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_1420555",
+   "day": 363,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_1420555.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 162
+ },
+ {
+  "lesion_id": "IL_9502709",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_5248727",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_5248727.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_0422061",
+   "day": 169,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0422061.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 168
+ },
+ {
+  "lesion_id": "IL_0045489",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_1550363",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_1550363.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_7567670",
+   "day": 169,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_7567670.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 168
+ },
+ {
+  "lesion_id": "IL_7592684",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_7271446",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_7271446.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_0215966",
+   "day": 178,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0215966.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 177
+ },
+ {
+  "lesion_id": "IL_4448125",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_7703372",
+   "day": 348,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_7703372.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_5952196",
+   "day": 530,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_5952196.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 182
+ },
+ {
+  "lesion_id": "IL_6874523",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_5986919",
+   "day": 246,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_5986919.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_4688928",
+   "day": 428,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_4688928.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 182
+ },
+ {
+  "lesion_id": "IL_3500230",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_1424226",
+   "day": 246,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_1424226.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_5579876",
+   "day": 428,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_5579876.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 182
+ },
+ {
+  "lesion_id": "IL_5880215",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_3817308",
+   "day": 351,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_3817308.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_2795838",
+   "day": 540,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_2795838.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 189
+ },
+ {
+  "lesion_id": "IL_0590618",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_4471036",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_4471036.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_1872534",
+   "day": 213,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_1872534.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 212
+ },
+ {
+  "lesion_id": "IL_6289467",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_7718063",
+   "day": 394,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_7718063.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_0906465",
+   "day": 611,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0906465.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 217
+ },
+ {
+  "lesion_id": "IL_3832160",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_2081095",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_2081095.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_7495371",
+   "day": 258,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_7495371.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 257
+ },
+ {
+  "lesion_id": "IL_8634081",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_7130157",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_7130157.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_2391053",
+   "day": 258,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_2391053.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 257
+ },
+ {
+  "lesion_id": "IL_1942008",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_3632331",
+   "day": 388,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_3632331.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_8796632",
+   "day": 668,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_8796632.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 280
+ },
+ {
+  "lesion_id": "IL_7701978",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_1710458",
+   "day": 271,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_1710458.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_7659833",
+   "day": 551,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_7659833.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 280
+ },
+ {
+  "lesion_id": "IL_6461107",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_7861879",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_7861879.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_3260549",
+   "day": 274,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_3260549.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 273
+ },
+ {
+  "lesion_id": "IL_1960901",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_0315336",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0315336.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_6340022",
+   "day": 327,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_6340022.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 326
+ },
+ {
+  "lesion_id": "IL_9780899",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_5440867",
+   "day": 201,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_5440867.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_5586765",
+   "day": 533,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_5586765.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 332
+ },
+ {
+  "lesion_id": "IL_2650341",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_9792371",
+   "day": 201,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_9792371.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_0500312",
+   "day": 533,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0500312.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 332
+ },
+ {
+  "lesion_id": "IL_1606166",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_4883071",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_4883071.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_1743989",
+   "day": 364,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_1743989.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 363
+ },
+ {
+  "lesion_id": "IL_4928645",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_8220216",
+   "day": 190,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_8220216.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_6455702",
+   "day": 555,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_6455702.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 365
+ },
+ {
+  "lesion_id": "IL_9125088",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_0674298",
+   "day": 190,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0674298.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_1456444",
+   "day": 555,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_1456444.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 365
+ },
+ {
+  "lesion_id": "IL_1242667",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_6278799",
+   "day": 190,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_6278799.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_9783456",
+   "day": 555,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_9783456.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 365
+ },
+ {
+  "lesion_id": "IL_8660809",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_3533200",
+   "day": 190,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_3533200.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_2527485",
+   "day": 555,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_2527485.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 365
+ },
+ {
+  "lesion_id": "IL_2419689",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_5944313",
+   "day": 190,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_5944313.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_7815762",
+   "day": 555,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_7815762.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 365
+ },
+ {
+  "lesion_id": "IL_2660758",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_3896647",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_3896647.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_5096227",
+   "day": 372,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_5096227.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 371
+ },
+ {
+  "lesion_id": "IL_5901315",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_4999921",
+   "day": 208,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_4999921.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_5380145",
+   "day": 579,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_5380145.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 371
+ },
+ {
+  "lesion_id": "IL_0681760",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_6908568",
+   "day": 183,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_6908568.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_9848607",
+   "day": 561,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_9848607.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 378
+ },
+ {
+  "lesion_id": "IL_1616180",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_5076288",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_5076288.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_6295455",
+   "day": 428,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_6295455.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 427
+ },
+ {
+  "lesion_id": "IL_2259881",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_0829387",
+   "day": 175,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0829387.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_7288186",
+   "day": 668,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_7288186.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 493
+ },
+ {
+  "lesion_id": "IL_6009972",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_5818320",
+   "day": 175,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_5818320.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_6469123",
+   "day": 668,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_6469123.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 493
+ },
+ {
+  "lesion_id": "IL_3532501",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_3597117",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_3597117.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_7513953",
+   "day": 509,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_7513953.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 508
+ },
+ {
+  "lesion_id": "IL_3891951",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_2069029",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_2069029.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_5186059",
+   "day": 531,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_5186059.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 530
+ },
+ {
+  "lesion_id": "IL_6647412",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_3635170",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_3635170.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_8276826",
+   "day": 533,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_8276826.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 532
+ },
+ {
+  "lesion_id": "IL_9937815",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_3512571",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_3512571.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_8054620",
+   "day": 611,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_8054620.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 610
+ },
+ {
+  "lesion_id": "IL_0120211",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_8881283",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_8881283.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_1646694",
+   "day": 668,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_1646694.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 667
+ },
+ {
+  "lesion_id": "IL_4863435",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_0757605",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0757605.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_6615000",
+   "day": 668,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_6615000.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 667
+ },
+ {
+  "lesion_id": "IL_8941894",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_8651048",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_8651048.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_4767345",
+   "day": 668,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_4767345.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 667
+ },
+ {
+  "lesion_id": "IL_0290025",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_5870625",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_5870625.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_8095641",
+   "day": 668,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_8095641.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 667
+ },
+ {
+  "lesion_id": "IL_6068088",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_5847438",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_5847438.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_0567128",
+   "day": 668,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_0567128.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 667
+ },
+ {
+  "lesion_id": "IL_3052366",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_8779853",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_8779853.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_1638625",
+   "day": 668,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_1638625.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 667
+ },
+ {
+  "lesion_id": "IL_5695745",
+  "label": "benin",
+  "t0": {
+   "isic_id": "ISIC_8141166",
+   "day": 1,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_8141166.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "t1": {
+   "isic_id": "ISIC_2536779",
+   "day": 668,
+   "url": "https://isic-archive.s3.us-east-1.amazonaws.com/images/ISIC_2536779.jpg",
+   "license": "CC-BY",
+   "attribution": "The University of Queensland Diamantina Institute, The University of Queensland, Dermatology Research Centre"
+  },
+  "jours": 667
+ }
+]
